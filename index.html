@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imaya Weerasekara | Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root{
+            --bg:#0b0f1a;
+            --glass:rgba(255,255,255,0.05);
+            --accent:#38bdf8;
+            --gradient:linear-gradient(135deg,#38bdf8,#a78bfa);
+        }
+
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+        body{background:var(--bg);color:#fff}
+
+        nav{
+            display:flex;justify-content:center;gap:25px;
+            padding:15px;background:rgba(0,0,0,0.6);
+            position:sticky;top:0
+        }
+        nav a{color:#fff;text-decoration:none}
+        nav a:hover{color:var(--accent)}
+
+        header{
+            height:100vh;display:flex;flex-direction:column;
+            justify-content:center;align-items:center;text-align:center
+        }
+
+        .profile-pic{
+            width:200px;height:200px;border-radius:50%;
+            border:3px solid var(--accent);margin-bottom:15px
+        }
+
+        header h1{
+            font-size:45px;
+            background:var(--gradient);
+            -webkit-background-clip:text;
+            color:transparent;
+        }
+
+        .btn{
+            margin-top:15px;
+            padding:10px 20px;
+            border-radius:25px;
+            background:var(--gradient);
+            color:#000;text-decoration:none;font-weight:bold;
+            display:inline-block
+        }
+
+        section{padding:60px 20px;max-width:1100px;margin:auto}
+        h2{margin-bottom:20px;border-left:4px solid var(--accent);padding-left:10px}
+
+        .about-container{
+            display:flex;gap:30px;align-items:center;flex-wrap:wrap
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px
+        }
+
+        .card{
+            background:var(--glass);
+            padding:20px;
+            border-radius:15px;
+            transition:0.3s;
+        }
+        .card:hover{transform:translateY(-10px)}
+
+        .tag{
+            display:inline-block;
+            background:rgba(255,255,255,0.1);
+            padding:6px 10px;
+            border-radius:20px;
+            margin:5px;
+            font-size:12px
+        }
+
+        /* ✅ FIXED PROGRESS BAR */
+        .progress{
+            background:#1f2937;
+            border-radius:10px;
+            overflow:hidden;
+            margin-top:10px;
+        }
+
+        .progress-bar{
+            height:8px;
+            background:var(--gradient);
+            width:0%;
+            transition: width 1.5s ease-in-out;
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+            gap:10px
+        }
+        .gallery img{width:100%;border-radius:10px}
+
+        form{
+            display:flex;flex-direction:column;gap:10px;
+            justify-content:center;align-items:center;text-align:center
+        }
+
+        input,textarea{
+            padding:10px;border:none;border-radius:8px;width:800px;
+        }
+
+        button{
+            padding:10px;border:none;width:100px;
+            background:var(--gradient);
+            border-radius:8px;font-weight:bold;
+        }
+
+        .socials{
+            margin-top:20px;font-size:20px;text-align:center
+        }
+
+        .socials i{margin-right:15px;cursor:pointer}
+        .socials i:hover{color:var(--accent)}
+
+        .fade{opacity:0;transform:translateY(40px);transition:1s}
+        .show{opacity:1;transform:translateY(0)}
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <img src="img/logo.jpg" class="profile-pic">
+    <h1>Imaya Weerasekara</h1>
+    <p id="typing"></p>
+
+    <a href="cv/Imaya%20Weerasekara%20CV.pdf" download class="btn">Download CV</a>
+    <a href="https://github.com/imayaweerasekara" class="btn">GitHub</a>
+</header>
+
+<section id="about" class="fade">
+    <h2>About Me</h2>
+    <div class="about-container">
+        <div>
+            <p>I am an undergraduate at IJSE passionate about UX/UI and frontend development. I create modern user-friendly interfaces.</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="grid skills">
+
+        <div class="card">
+            <h3>Frontend</h3>
+            <div class="tag">HTML</div><div class="tag">CSS</div><div class="tag">JavaScript</div><div class="tag">React</div>
+            <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>Backend</h3>
+            <div class="tag">Node.js</div><div class="tag">Express</div><div class="tag">Spring Boot</div>
+            <div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX</h3>
+            <div class="tag">Figma</div><div class="tag">Design Systems</div>
+            <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>Database</h3>
+            <div class="tag">MongoDB</div><div class="tag">MySQL</div>
+            <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ✅ YOUR PROJECT SECTION (UNCHANGED) -->
+<section id="projects" class="fade">
+    <h2>Projects</h2>
+    <div class="grid">
+
+        <div class="card">
+            <h3>Bookclub System</h3>
+            <p>Developed a full-stack web app for creating, editing, and managing library books...</p>
+            <a href="https://github.com/imayaweerasekara/Bookclub_management_system.git">GitHub Link</a>
+        </div>
+
+        <div class="card">
+            <h3>EcoTrip UI</h3>
+            <p>Designed a mobile travel app UI using Figma...</p>
+            <a href="#https://www.figma.com/design/RNktlsyBcHM9mbU8J1ccPX/ETCP_02">Figma Link</a>
+        </div>
+
+        <div class="card">
+            <h3>ZENCARE</h3>
+            <p>Modern healthcare UI system...</p>
+            <a href="#https://www.figma.com/design/KbY1UiEPkke64n8liHPp6k/Clinic">Figma Link</a>
+        </div>
+
+        <div class="card">
+            <h3>PROMOTIONAL POSTERS</h3>
+            <p>Social media marketing designs...</p>
+            <a href="#https://www.figma.com/design/cRSxwSwMaRbH1xm2clTi0o/Ads">Figma Link</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ✅ YOUR GALLERY (UNCHANGED) -->
+<section id="gallery" class="fade">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.13.40.jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.13.40%20(1).jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.02.02.jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.13.39.jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.13.41.jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.29.40.jpeg">
+    </div>
+</section>
+
+<!-- ✅ YOUR CONTACT (UNCHANGED) -->
+<section id="contact" class="fade">
+    <h2>Contact</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <div class="socials">
+        <a href="https://www.linkedin.com/in/imaya-weerasekara-a95a412a0"><i class="fab fa-linkedin"></i></a>
+        <a href="tel:+94702626197"><i class="fas fa-phone"></i></a>
+        <a href="https://wa.me/94702626197"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:weerasekaraiuw@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+</section>
+
+<footer style="text-align:center;padding:20px;color:#aaa">
+    © 2026 Imaya Weerasekara
+</footer>
+
+<script>
+    // typing effect
+    const text="UX/UI Designer | Frontend Developer";
+    let i=0;
+
+    function typing(){
+        if(i<text.length){
+            document.getElementById("typing").innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typing,80);
+        }
+    }
+    typing();
+
+    // fade animation
+    const elements=document.querySelectorAll(".fade");
+
+    const observer=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+            if(entry.isIntersecting){
+                entry.target.classList.add("show");
+            }
+        });
+    },{threshold:0.3});
+
+    elements.forEach(el=>observer.observe(el));
+
+    // ✅ FIXED PROGRESS BAR ANIMATION
+    const skillSection=document.querySelector("#skills");
+    const bars=document.querySelectorAll(".progress-bar");
+
+    const skillObserver=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+            if(entry.isIntersecting){
+                bars.forEach(bar=>{
+                    bar.style.width = bar.getAttribute("data-width");
+                });
+            }
+        });
+    },{threshold:0.5});
+
+    skillObserver.observe(skillSection);
+
+    // form
+    document.querySelector("form").addEventListener("submit",function(e){
+        e.preventDefault();
+        alert("Message Sent 🚀");
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
+
+<!--
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imaya Weerasekara | Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root{
+            &#45;&#45;bg:#0b0f1a;
+            &#45;&#45;glass:rgba(255,255,255,0.05);
+            &#45;&#45;accent:#38bdf8;
+            &#45;&#45;gradient:linear-gradient(135deg,#38bdf8,#a78bfa);
+        }
+
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+        body{background:var(&#45;&#45;bg);color:#fff}
+
+        /* NAV */
+        nav{
+            display:flex;justify-content:center;gap:25px;
+            padding:15px;background:rgba(0,0,0,0.6);
+            position:sticky;top:0
+        }
+        nav a{color:#fff;text-decoration:none}
+        nav a:hover{color:var(&#45;&#45;accent)}
+
+        /* HEADER */
+        header{
+            height:100vh;display:flex;flex-direction:column;
+            justify-content:center;align-items:center;text-align:center
+        }
+
+        .profile-pic{
+            width:200px;height:200px;border-radius:50%;
+            border:3px solid var(&#45;&#45;accent);margin-bottom:15px
+        }
+
+        header h1{
+            font-size:45px;
+            background:var(&#45;&#45;gradient);
+            -webkit-background-clip:text;
+            color:transparent;
+        }
+
+        .btn{
+            margin-top:15px;
+            padding:10px 20px;
+            border-radius:25px;
+            background:var(&#45;&#45;gradient);
+            color:#000;text-decoration:none;font-weight:bold;
+            display:inline-block
+        }
+
+        /* SECTIONS */
+        section{padding:60px 20px;max-width:1100px;margin:auto}
+        h2{margin-bottom:20px;border-left:4px solid var(&#45;&#45;accent);padding-left:10px}
+
+        /* ABOUT */
+        .about-container{
+            display:flex;gap:30px;align-items:center;flex-wrap:wrap
+        }
+       /* .about-img{width:150px;border-radius:15px;display: flex;justify-content: right;align-items: center;gap: 10rem}
+*/
+        /* CARDS */
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px
+        }
+
+        .card{
+            background:var(&#45;&#45;glass);
+            padding:20px;
+            border-radius:15px;
+            transition:0.3s;
+        }
+        .card:hover{transform:translateY(-10px)}
+
+        .card img{
+            width:100%;margin-top:10px;border-radius:10px
+        }
+        .skills{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+
+        .card.show{opacity:1;transform:translateY(0)}
+        .card:hover{transform:translateY(-10px) scale(1.03)}
+
+        .tag{
+            display:inline-block;
+            background:rgba(255,255,255,0.1);
+            padding:6px 10px;
+            border-radius:20px;
+            margin:5px;
+            font-size:12px
+        }
+
+        .progress{
+            background:#1f2937;
+            border-radius:10px;
+            overflow:hidden;margin-top:10px
+        }
+        .progress-bar{
+            height:8px;
+            background:var(&#45;&#45;gradient);
+            width:0;
+            transition:2s
+        }
+
+        /* GALLERY */
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+            gap:10px
+        }
+        .gallery img{width:100%;border-radius:10px}
+
+        /* FORM */
+        form{display:flex;flex-direction:column;gap:10px;justify-content:center;align-items:center;text-align:center}
+        input,textarea{
+            padding:10px;border:none;border-radius:8px ; width: 800px;
+        }
+        button{
+            padding:10px;border:none;width: 100px ;background:var(&#45;&#45;gradient);
+            border-radius:8px;font-weight:bold ;
+        }
+
+        /* SOCIAL */
+        .socials{margin-top:20px;font-size:20px;justify-content:center;align-items:center;text-align:center}
+        .socials i{margin-right:15px;cursor:pointer}
+        .socials i:hover{color:var(&#45;&#45;accent)}
+
+        /* ANIMATION */
+        .fade{opacity:0;transform:translateY(40px);transition:1s}
+        .show{opacity:1;transform:translateY(0)}
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <img src="img/logo.jpg" class="profile-pic">
+    <h1>Imaya Weerasekara</h1>
+    <p id="typing"></p>
+
+    <a href="cv/Imaya%20Weerasekara%20CV.pdf" download class="btn">Download CV</a>
+    <a href="https://github.com/imayaweerasekara" class="btn">GitHub</a>
+</header>
+
+<section id="about" class="fade">
+    <h2>About Me</h2>
+    <div class="about-container">
+        <div>
+            <p>I am an undergraduate at IJSE passionate about UX/UI and frontend development. I create modern user-friendly interfaces.</p>
+        </div>
+        &lt;!&ndash;<img src="img/WhatsApp%20Image%202026-04-20%20at%2018.29.40.jpeg" class="about-img">&ndash;&gt;
+    </div>
+</section>
+
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="grid skills">
+
+        <div class="card">
+            <h3>Frontend</h3>
+            <div class="tag">HTML</div><div class="tag">CSS</div><div class="tag">JavaScript</div><div class="tag">React</div>
+            <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>Backend</h3>
+            <div class="tag">Node.js</div><div class="tag">Express</div><div class="tag">Spring Boot</div>
+            <div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX</h3>
+            <div class="tag">Figma</div><div class="tag">Design Systems</div>
+            <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>Database</h3>
+            <div class="tag">MongoDB</div><div class="tag">MySQL</div>
+            <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="projects" class="fade">
+    <h2>Projects</h2>
+    <div class="grid">
+
+        <div class="card">
+            <h3>Bookclub System</h3>
+            <p>Developed a full-stack web app for creating, editing, and managing library
+                books, authors, and inventory records. Implemented JWT-based authentication for secure user login and session.
+                Built a responsive UI using Tailwind CSS for seamless access across devices. Integrated MongoDB for efficient
+                data storage and retrieval. Ensuredsmooth front-end and back-end communication using Express.js APIs</p>
+            <a href="https://github.com/imayaweerasekara/Bookclub_management_system.git">GitHub Link </a>
+
+        </div>
+
+        <div class="card">
+            <h3>EcoTrip UI</h3>
+            <p>Designed a mobile travel app UI with onboarding, login, destination
+                exploration, booking, and payment screens using Figma.
+                Applied UX principles like clear navigation, visual hierarchy, and consistent UI
+                components to improve us ability</p>
+            <a href="#https://www.figma.com/design/RNktlsyBcHM9mbU8J1ccPX/ETCP_02?node-id=0-1&t=9GZeDoD4tpKoLpVb-1">Figma Link </a>
+
+        </div>
+
+        <div class="card">
+            <h3>ZENCARE</h3>
+            <p>Zen Care Medical Center UI is a modern and user-friendly interface designed
+                for a healthcare management system.
+                It allows patients to book appointments, view doctors’ details, and access
+                medical services easily.
+                Admins and staff can manage schedules, patient records, and service
+                information efficiently through the dashboard.
+            </p>
+            <a href="#https://www.figma.com/design/KbY1UiEPkke64n8liHPp6k/Clinic?node-id=0-1&t=eBcP9ev2CBvzQtoU-1">Figma Link </a>
+
+        </div>
+
+        <div class="card">
+            <h3>PROMOTIONAL POSTERS</h3>
+            <p>Designed social media advertising posters for food and beverage
+                promotions, including burgers, coffee, and menu highlights.
+                Applied strong visual hierarchy, modern typography, and product-focused
+                layouts to create eye-catching promotional designs.
+                Developed engaging marketing visuals optimized for social media platforms
+                to effectively attract and communicate with target audiences.
+            </p>
+            <a href="#https://www.figma.com/design/cRSxwSwMaRbH1xm2clTi0o/Ads?node-id=0-1&t=3lcLpDIMn32FxiQq-1">Figma Link </a>
+
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery" class="fade">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.29.40.jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.13.41.jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.13.39.jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.02.02.jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.13.40%20(1).jpeg">
+        <img src="img/WhatsApp%20Image%202026-04-20%20at%2018.13.40.jpeg">
+    </div>
+</section>
+
+<section id="contact" class="fade">
+    <h2>Contact</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+
+    <div class="socials">
+        <a href="https://www.linkedin.com/in/imaya-weerasekara-a95a412a0"><i class="fab fa-linkedin"></i></a>
+        <a href="tel:+94702626197"><i class="fas fa-phone"></i></a>
+        <a href="https://wa.me/94702626197"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:weerasekaraiuw@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+
+</section>
+
+<footer style="text-align:center;padding:20px;color:#aaa">
+    © 2026 Imaya Weerasekara
+</footer>
+
+<script>
+    // typing
+    const text="UX/UI Designer | Frontend Developer";
+    let i=0;
+    function typing(){
+        if(i<text.length){
+            document.getElementById("typing").innerHTML+=text.charAt(i);
+            i++;setTimeout(typing,80);
+        }}
+    typing();
+
+    // scroll animation
+    const elements=document.querySelectorAll(".fade");
+    const observer=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+            if(entry.isIntersecting){
+                entry.target.classList.add("show");
+            }});
+    });
+    elements.forEach(el=>observer.observe(el));
+ /*   // scroll animation
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('show');
+            }
+        });
+    });
+    cards.forEach(card => observer.observe(card));*/
+
+    // progress bar animation
+    const bars = document.querySelectorAll('.progress-bar');
+    setTimeout(()=>{
+        bars.forEach(bar=>{
+            bar.style.width = bar.getAttribute('data-width');
+        })
+    },1000);
+
+    // form
+    document.querySelector("form").addEventListener("submit",function(e){
+        e.preventDefault();
+        alert("Message Sent 🚀");
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
+-->
+
+
+<!--
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imaya Weerasekara | Premium Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root{
+            &#45;&#45;bg:#0b0f1a;
+            &#45;&#45;card:rgba(255,255,255,0.05);
+            &#45;&#45;glass:rgba(255,255,255,0.08);
+            &#45;&#45;accent:#6ee7ff;
+            &#45;&#45;gradient:linear-gradient(135deg,#38bdf8,#a78bfa);
+        }
+
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+        body{background:var(&#45;&#45;bg);color:#fff}
+
+        nav{
+            display:flex;justify-content:center;gap:25px;
+            padding:15px;background:rgba(0,0,0,0.6);
+            backdrop-filter:blur(10px);
+            position:sticky;top:0;z-index:1000
+        }
+        nav a{color:#fff;text-decoration:none;font-size:14px;transition:.3s}
+        nav a:hover{color:var(&#45;&#45;accent)}
+
+        header{
+            height:100vh;display:flex;flex-direction:column;
+            justify-content:center;align-items:center;text-align:center
+        }
+
+        header h1{
+            font-size:50px;
+            background:var(&#45;&#45;gradient);
+            -webkit-background-clip:text;
+            color:transparent;
+        }
+
+        .typing{
+            margin-top:10px;
+            font-size:18px;
+            color:#aaa;
+        }
+
+        .btn{
+            margin-top:25px;
+            padding:12px 25px;
+            border-radius:30px;
+            background:var(&#45;&#45;gradient);
+            color:#000;text-decoration:none;font-weight:600;
+            transition:.3s
+        }
+        .btn:hover{transform:scale(1.1)}
+
+        section{padding:80px 20px;max-width:1100px;margin:auto}
+        h2{margin-bottom:30px;border-left:4px solid var(&#45;&#45;accent);padding-left:10px}
+
+        .grid{display:grid;gap:25px}
+        .projects{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+        .skills{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+
+        .card{
+            background:var(&#45;&#45;glass);
+            border-radius:20px;
+            padding:25px;
+            backdrop-filter:blur(12px);
+            transition:.4s;
+            opacity:0;transform:translateY(50px)
+        }
+        .card.show{opacity:1;transform:translateY(0)}
+        .card:hover{transform:translateY(-10px) scale(1.03)}
+
+        .tag{
+            display:inline-block;
+            background:rgba(255,255,255,0.1);
+            padding:6px 10px;
+            border-radius:20px;
+            margin:5px;
+            font-size:12px
+        }
+
+        .progress{
+            background:#1f2937;
+            border-radius:10px;
+            overflow:hidden;margin-top:10px
+        }
+        .progress-bar{
+            height:8px;
+            background:var(&#45;&#45;gradient);
+            width:0;
+            transition:2s
+        }
+
+        footer{text-align:center;padding:30px;color:#aaa}
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>Imaya Weerasekara</h1>
+    <div class="typing" id="typing"></div>
+    <a href="https://github.com/imayaweerasekara" class="btn" target="_blank">View GitHub</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>I am an undergraduate at IJSE passionate about UX/UI design and frontend development. I create modern, user-friendly interfaces and love building responsive web experiences.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="grid skills">
+
+        <div class="card">
+            <h3>Frontend</h3>
+            <div class="tag">HTML</div><div class="tag">CSS</div><div class="tag">JavaScript</div><div class="tag">React</div>
+            <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>Backend</h3>
+            <div class="tag">Node.js</div><div class="tag">Express</div><div class="tag">Spring Boot</div>
+            <div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX</h3>
+            <div class="tag">Figma</div><div class="tag">Design Systems</div>
+            <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+        </div>
+
+        <div class="card">
+            <h3>Database</h3>
+            <div class="tag">MongoDB</div><div class="tag">MySQL</div>
+            <div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="grid projects">
+
+        <div class="card">
+            <h3>Bookclub System</h3>
+            <p>Full-stack app with authentication and responsive UI.</p>
+        </div>
+
+        <div class="card">
+            <h3>ZenCare UI</h3>
+            <p>Healthcare dashboard UI design.</p>
+        </div>
+
+        <div class="card">
+            <h3>EcoTrip</h3>
+            <p>Travel mobile app UI.</p>
+        </div>
+
+        <div class="card">
+            <h3>EventMate</h3>
+            <p>Event planning app prototype.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <div class="card">
+            <p>Email: weerasekaraiuw@gmail.com</p>
+
+        </div>
+        <div class="card">
+            <p>Phone: +94 70 2626 197</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Imaya Weerasekara</p>
+</footer>
+
+<script>
+    // typing effect
+    const text = "UX/UI Designer | Frontend Developer";
+    let i = 0;
+    function typing(){
+        if(i < text.length){
+            document.getElementById("typing").innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typing, 80);
+        }
+    }
+    typing();
+
+    // scroll animation
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting){
+                entry.target.classList.add('show');
+            }
+        });
+    });
+    cards.forEach(card => observer.observe(card));
+
+    // progress bar animation
+    const bars = document.querySelectorAll('.progress-bar');
+    setTimeout(()=>{
+        bars.forEach(bar=>{
+            bar.style.width = bar.getAttribute('data-width');
+        })
+    },1000);
+</script>
+
+</body>
+</html>
+-->
